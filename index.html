@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Table 12 · Order</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="bar">
+  <div>
+    <p class="eyebrow">Table 12</p>
+    <h1>Nile Kitchen</h1>
+  </div>
+  <button id="cart-button" class="cart" type="button" aria-expanded="false">Order <span id="cart-count">0</span></button>
+</header>
+
+<main>
+  <nav id="tabs" class="tabs" aria-label="Menu categories"></nav>
+  <section id="menu" class="menu"></section>
+</main>
+
+<aside id="cart" class="cart-panel" hidden aria-label="Your order">
+  <div class="cart-head">
+    <h2>Your order</h2>
+    <button id="cart-close" type="button" aria-label="Close order">Close</button>
+  </div>
+  <ul id="cart-lines" class="lines"></ul>
+  <dl class="totals">
+    <div><dt>Subtotal</dt><dd id="subtotal">EGP 0</dd></div>
+    <div><dt>Service 14%</dt><dd id="service">EGP 0</dd></div>
+    <div class="grand"><dt>Total</dt><dd id="total">EGP 0</dd></div>
+  </dl>
+  <button id="confirm" class="confirm" type="button">Send to kitchen</button>
+  <p class="note">Demo only. No payment is taken.</p>
+</aside>
+
+<div id="done" class="done" hidden>
+  <h2>Sent to the kitchen</h2>
+  <p id="done-lines"></p>
+  <button id="again" type="button">Start another order</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
